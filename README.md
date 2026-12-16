@@ -1,20 +1,12 @@
 <p align="center">
-  <a href="https://farlook.dev"><img src="https://raw.githubusercontent.com/farlookhq/farlook-opencode/main/banner.png" width="100%" alt="Farlook"></a>
+  <a href="https://farlook.dev"><img src="banner.png" width="100%" alt="Farlook for OpenCode"></a>
 </p>
-
-<h1 align="center">Farlook for OpenCode</h1>
 
 <p align="center">Search from the native web search provider or run <code>/farlook</code> for a cited answer.</p>
 
 <p align="center">
-  <img alt="Farlook: Plugin" src="https://img.shields.io/badge/Farlook-Plugin-315bff?style=flat-square&amp;labelColor=101830">
-  <img alt="Requires: OpenCode v2" src="https://img.shields.io/badge/Requires-OpenCode%20v2-273663?style=flat-square&amp;labelColor=101830">
-  <a href="https://farlook.dev/dashboard/keys"><img alt="Get an API key" src="https://img.shields.io/badge/Get_an_API_key-315bff?style=flat-square"></a>
+  <strong>OpenCode v2</strong> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-opencode/issues">Issues</a>
 </p>
-
-<p align="center"><a href="#install">Install</a> &nbsp;·&nbsp; <a href="#try-it">Example</a> &nbsp;·&nbsp; <a href="#web-tools">Tools</a> &nbsp;·&nbsp; <a href="https://farlook.dev/docs">API docs</a> &nbsp;·&nbsp; <a href="https://github.com/farlookhq/farlook-opencode/issues">Issues</a></p>
-
----
 
 ## Install
 
@@ -91,7 +83,5 @@ use `job_status` to resume. [Standard API pricing](https://farlook.dev/pricing) 
   Keep secrets out of prompts, URLs and committed configuration.
 
 </details>
-
----
 
 **More from Farlook** &nbsp; [Claude Code](https://github.com/farlookhq/farlook-claude-code) · [Codex](https://github.com/farlookhq/farlook-codex) · [SDKs](https://farlook.dev/docs/sdks)
