@@ -10,15 +10,16 @@
 
 ## Install
 
-Create a [workspace key](https://farlook.dev/dashboard/keys) with `usage`, `search` and `extract` access.
-Set it in the environment that launches OpenCode. For a Bash session:
-
 ```bash
-read -rsp "Farlook API key: " FARLOOK_API_KEY
-export FARLOOK_API_KEY
+opencode plugin add @farlook/opencode
 ```
 
-Add the npm package to `opencode.json`. OpenCode installs it automatically:
+Make the key available to the OpenCode service. Run `/reload` and check `/mcps`.
+
+<details>
+<summary>Optional: configure the search provider</summary>
+
+Edit the installed entry in `opencode.json` to use Farlook for built-in web search:
 
 ```json
 {
@@ -26,15 +27,15 @@ Add the npm package to `opencode.json`. OpenCode installs it automatically:
   "plugins": [
     {
       "package": "@farlook/opencode",
-      "options": { "defaultSearch": false }
+      "options": { "defaultSearch": true }
     }
   ]
 }
 ```
 
-Make the key available to the OpenCode service. Run `/reload` and check `/mcps`.
-Set `defaultSearch` to `true` to route built-in web search through Farlook.
 The provider requests five results per search. An existing `farlook` MCP entry is preserved.
+
+</details>
 
 <details>
 <summary>Install from GitHub instead</summary>
@@ -47,6 +48,16 @@ npm install --prefix ./farlook-opencode
 Use `./farlook-opencode` as the package path in the configuration above.
 
 </details>
+
+## Connect your workspace
+
+Create a [workspace key](https://farlook.dev/dashboard/keys) with `usage`, `search` and `extract` access.
+Set it in the environment that launches OpenCode. For a Bash session:
+
+```bash
+read -rsp "Farlook API key: " FARLOOK_API_KEY
+export FARLOOK_API_KEY
+```
 
 > [!TIP]
 > Ask “How many Farlook credits do I have left?” to check your connection without spending credits.
