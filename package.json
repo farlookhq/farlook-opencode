@@ -1,6 +1,16 @@
 {
-  "name": "opencode-farlook",
+  "name": "@farlook/opencode",
+  "publishConfig": { "access": "public" },
   "version": "1.0.0",
+  "description": "Farlook web search, cited answers and hosted MCP tools for OpenCode v2.",
+  "keywords": ["opencode", "opencode-plugin", "farlook", "web-search", "mcp"],
+  "homepage": "https://github.com/farlookhq/farlook-opencode#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/farlookhq/farlook-opencode.git"
+  },
+  "bugs": "https://github.com/farlookhq/farlook-opencode/issues",
+  "files": ["index.js"],
   "type": "module",
   "exports": { ".": "./index.js" },
   "dependencies": { "@opencode/plugin": "^2.5.1" }

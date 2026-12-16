@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://farlook.dev"><img src="banner.png" width="100%" alt="Farlook for OpenCode"></a>
+  <a href="https://farlook.dev"><img src="https://raw.githubusercontent.com/farlookhq/farlook-opencode/main/banner.png" width="100%" alt="Farlook for OpenCode"></a>
 </p>
 
 <p align="center">Search from the native web search provider or run <code>/farlook</code> for a cited answer.</p>
@@ -18,21 +18,14 @@ read -rsp "Farlook API key: " FARLOOK_API_KEY
 export FARLOOK_API_KEY
 ```
 
-From your project root:
-
-```bash
-git clone https://github.com/farlookhq/farlook-opencode.git
-npm install --prefix ./farlook-opencode
-```
-
-Merge this entry into `opencode.json`:
+Add the npm package to `opencode.json`. OpenCode installs it automatically:
 
 ```json
 {
   "$schema": "https://opencode.ai/config.json",
   "plugins": [
     {
-      "package": "./farlook-opencode",
+      "package": "@farlook/opencode",
       "options": { "defaultSearch": false }
     }
   ]
@@ -42,6 +35,18 @@ Merge this entry into `opencode.json`:
 Make the key available to the OpenCode service. Run `/reload` and check `/mcps`.
 Set `defaultSearch` to `true` to route built-in web search through Farlook.
 The provider requests five results per search. An existing `farlook` MCP entry is preserved.
+
+<details>
+<summary>Install from GitHub instead</summary>
+
+```bash
+git clone https://github.com/farlookhq/farlook-opencode.git
+npm install --prefix ./farlook-opencode
+```
+
+Use `./farlook-opencode` as the package path in the configuration above.
+
+</details>
 
 > [!TIP]
 > Ask “How many Farlook credits do I have left?” to check your connection without spending credits.
