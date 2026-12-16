@@ -1,0 +1,7 @@
+{
+  "name": "opencode-farlook",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": { ".": "./index.js" },
+  "dependencies": { "@opencode/plugin": "^2.5.1" }
+}
