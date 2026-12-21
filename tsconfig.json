@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "strict": true, "skipLibCheck": true, "noEmit": true, "target": "ESNext",
+    "module": "Preserve", "moduleResolution": "Bundler", "types": ["bun"],
+    "allowImportingTsExtensions": true
+  },
+  "include": ["*.ts"]
+}
