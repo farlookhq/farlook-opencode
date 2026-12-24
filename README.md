@@ -72,6 +72,17 @@ For manual API keys, see [direct MCP](https://farlook.dev/mcp).
 
 Look for v20.3.0 and v18.17.0 in the [Node.js reference](https://nodejs.org/api/globals.html#static-method-abortsignalanysignals).
 
+## Compare two dates
+
+With workspace `extract` access, run this command in v1.2.0:
+
+```text
+/farlook-rewind Compare https://www.php.net/ on 2026-12-01 and 2026-12-24. Quote the changed release link.
+```
+
+The two dates are UTC cutoffs. Check the actual capture times. A comparison costs two credits.
+You can also use the [compiled v1.2.0 package](https://github.com/farlookhq/farlook-opencode/releases/download/v1.2.0/farlook-opencode-1.2.0.tgz) from GitHub Releases.
+
 ## Web tools
 
 Workspace sign-in uses `https://farlook.dev/v1/mcp/oauth` over Streamable HTTP.
@@ -82,6 +93,8 @@ Only tools allowed by the granted permissions appear.
 | :--- | :--- | :--- |
 | `search` | Find ranked sources and excerpts | `search` |
 | `extract` | Read one public page as Markdown, HTML or text | `extract` |
+| `rewind` | Read a capture, list dates or compare two archived versions | `extract` |
+| `contents` | Retrieve up to 10 archived URLs with `snapshotAsOf` | `extract` |
 | `batch_extract` | Read a list of known URLs | `extract` |
 | `map` | Discover URLs on a site | `map` |
 | `crawl` | Collect a bounded set of pages | `crawl` |

@@ -21,7 +21,7 @@ for (const plugin of ["farlook", "farlook-guest"]) {
   await add(claude, `${plugin}/.claude-plugin/plugin.json`)
   await add(codex, `${plugin}/.codex-plugin/plugin.json`)
   await add(codex, `${plugin}/codex-mcp.json`)
-  for (const name of plugin === "farlook" ? ["web", "compare-pages", "extract-record"] : ["web"]) {
+  for (const name of plugin === "farlook" ? ["web", "compare-pages", "extract-record", "rewind"] : ["web"]) {
     const path = `${plugin}/skills/${name}/SKILL.md`
     const bytes = await add(claude, path)
     if (!Buffer.from(bytes).equals(await Bun.file(join(codex, path)).bytes())) throw Error(`Skill mismatch: ${path}`)

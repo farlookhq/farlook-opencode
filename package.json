@@ -3,8 +3,8 @@
   "publishConfig": {
     "access": "public"
   },
-  "version": "1.1.1",
-  "description": "Farlook web search, cited answers and hosted MCP tools for OpenCode v2.",
+  "version": "1.2.0",
+  "description": "Farlook web search, Rewind archived pages and hosted MCP tools for OpenCode v2.",
   "keywords": ["opencode", "opencode-plugin", "farlook", "web-search", "mcp"],
   "homepage": "https://github.com/farlookhq/farlook-opencode#readme",
   "repository": {
