@@ -18,6 +18,11 @@ Run `/reload`. New installations start with guest search and Markdown previews.
 Run `/connect` → **Farlook** → **Sign in with Farlook** to use workspace tools.
 An existing manual `farlook` connection remains in use until you sign in through `/connect`.
 
+Select the matching Data permission during sign-in (`social` for Social). Try
+`/farlook-data List my categories and show the inputs and price for twitter.search`.
+The command discovers methods from workspace MCP. Catalog reads are free.
+Calling a method can spend credits per page. Guest mode has no Data access.
+
 <details>
 <summary>Optional: configure the search provider</summary>
 
@@ -74,14 +79,14 @@ Look for v20.3.0 and v18.17.0 in the [Node.js reference](https://nodejs.org/api/
 
 ## Compare two dates
 
-With workspace `extract` access, run this command in v1.2.0:
+With workspace `extract` access, run this command in v1.3.0:
 
 ```text
 /farlook-rewind Compare https://www.php.net/ on 2026-12-01 and 2026-12-24. Quote the changed release link.
 ```
 
 The two dates are UTC cutoffs. Check the actual capture times. A comparison costs two credits.
-You can also use the [compiled v1.2.0 package](https://github.com/farlookhq/farlook-opencode/releases/download/v1.2.0/farlook-opencode-1.2.0.tgz) from GitHub Releases.
+You can also use the [compiled v1.3.0 package](https://github.com/farlookhq/farlook-opencode/releases/download/v1.3.0/farlook-opencode-1.3.0.tgz) from GitHub Releases.
 
 ## Web tools
 
